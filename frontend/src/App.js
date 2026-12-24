@@ -2,7 +2,8 @@
 import React, { useState, useEffect, useCallback, useRef, useMemo } from 'react';
 import './index.css';
 
-const API_BASE = 'http://localhost:8000';
+// const API_BASE = 'http://localhost:8000';
+const API_BASE = 'https://multilayer-net-analyzer.onrender.com';
 
 function App() {
   const [topic, setTopic] = useState('');
