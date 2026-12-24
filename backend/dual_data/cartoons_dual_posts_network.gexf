@@ -1,0 +1,3795 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-02-14">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="3" title="topic" type="string" />
+      <attribute id="4" title="platform" type="string" />
+      <attribute id="5" title="flow" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="type" type="string" />
+      <attribute id="1" title="platform" type="string" />
+      <attribute id="2" title="engagement_source" type="string" />
+    </attributes>
+    <nodes>
+      <node id="johnnytoons.bsky.social" label="johnnytoons.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="alikei.bsky.social" label="alikei.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="GlitchGhost@retro-gaiden.com" label="GlitchGhost@retro-gaiden.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="Bongolian@mstdn.social" label="Bongolian@mstdn.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="Jinjirrie" label="Jinjirrie">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="bentheboarder.bsky.social" label="bentheboarder.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="Crystal_Fish_Caves@mstdn.party" label="Crystal_Fish_Caves@mstdn.party">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="kiddraws12.bsky.social" label="kiddraws12.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="mynameissneeze.bsky.social" label="mynameissneeze.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="bigbadbuzzard.bsky.social" label="bigbadbuzzard.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="michellesmeralda.bsky.social" label="michellesmeralda.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="rat3ded.bsky.social" label="rat3ded.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="rootbeercutie.bsky.social" label="rootbeercutie.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="talkingoverformers.bsky.social" label="talkingoverformers.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="sfcd.eu@bsky.brid.gy" label="sfcd.eu@bsky.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="harescentot1995.bsky.social" label="harescentot1995.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="frankcookiefox.bsky.social" label="frankcookiefox.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="caboosetheelf.bsky.social" label="caboosetheelf.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="admin@socel.net" label="admin@socel.net">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="HermitsDaily" label="HermitsDaily">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="kateduvall.bsky.social" label="kateduvall.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="docdrwho@me.dm" label="docdrwho@me.dm">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="Gryficowa" label="Gryficowa">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="artaxerxesart.bsky.social" label="artaxerxesart.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="erflynncomics.com" label="erflynncomics.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="beast-of-gevaudan.bsky.social" label="beast-of-gevaudan.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="vladimir_balcar@zpravobot.news" label="vladimir_balcar@zpravobot.news">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="p-star56.bsky.social" label="p-star56.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jmcdonall.bsky.social" label="jmcdonall.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="dwwilliamson" label="dwwilliamson">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="AdamOnza@mastodon.online" label="AdamOnza@mastodon.online">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="tommymacyv.bsky.social" label="tommymacyv.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="newsmonkey.bsky.social" label="newsmonkey.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="osoanimation.bsky.social" label="osoanimation.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="f3rri-ferris.bsky.social" label="f3rri-ferris.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="charizart.bsky.social" label="charizart.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="shadow27.bsky.social" label="shadow27.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jackzix.bsky.social" label="jackzix.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="punpantz.bsky.social" label="punpantz.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="margareterosali.bsky.social" label="margareterosali.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="keoenl.bsky.social" label="keoenl.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="ghostfan094.bsky.social" label="ghostfan094.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="pugzillatoons.bsky.social" label="pugzillatoons.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="estonius.com" label="estonius.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="dcstumpy.com" label="dcstumpy.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="charr0.bsky.social" label="charr0.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="sarcasticpolitics.bsky.social" label="sarcasticpolitics.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="hazbindemon.bsky.social" label="hazbindemon.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="tessshadowcast.bsky.social" label="tessshadowcast.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="senoritavixy.bsky.social" label="senoritavixy.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jacktheanimator.bsky.social" label="jacktheanimator.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="peterjriley2024" label="peterjriley2024">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="nathanielbaconx.bsky.social" label="nathanielbaconx.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="candiceberken.bsky.social" label="candiceberken.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="paudlitschek.bsky.social" label="paudlitschek.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="beiman-nancy.bsky.social" label="beiman-nancy.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="guysingerii.bsky.social" label="guysingerii.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="wayneedsonbryan.bsky.social" label="wayneedsonbryan.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="netolsfry.bsky.social" label="netolsfry.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="Dawn_Riley@loops.video" label="Dawn_Riley@loops.video">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="shesgiantess.bsky.social" label="shesgiantess.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="wreckogekko.bsky.social" label="wreckogekko.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="kingbabyduckesh.bsky.social" label="kingbabyduckesh.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="sorokti.bsky.social" label="sorokti.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="cerealbowl@stream.box464.com" label="cerealbowl@stream.box464.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="shiezson.bsky.social" label="shiezson.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="necromancy4kids.bsky.social" label="necromancy4kids.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="nefemart.bsky.social" label="nefemart.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="buidlstoerung.bsky.social" label="buidlstoerung.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="johnsonbridgwater.bsky.social" label="johnsonbridgwater.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="wysminityartworks.bsky.social" label="wysminityartworks.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="lielasworld.bsky.social" label="lielasworld.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="rinapiccolo.bsky.social" label="rinapiccolo.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="craigduncan@mastodon.au" label="craigduncan@mastodon.au">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="kidbongofury.bsky.social" label="kidbongofury.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jellyfoot.bsky.social" label="jellyfoot.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="fonscene.bsky.social" label="fonscene.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="lalah@sakurajima.moe" label="lalah@sakurajima.moe">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="jasoncartoons.bsky.social" label="jasoncartoons.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jjgabin.bsky.social" label="jjgabin.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="Swede1952@universeodon.com" label="Swede1952@universeodon.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="cynicalelysian@mastodon.online" label="cynicalelysian@mastodon.online">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="debutniverse.at.app.wafrn.net" label="debutniverse.at.app.wafrn.net">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="bozmugabe.bsky.social" label="bozmugabe.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="funnytimesofficial.bsky.social" label="funnytimesofficial.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="doodlepeeps.bsky.social" label="doodlepeeps.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="verbalrd.bsky.social" label="verbalrd.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="marcgraue.bsky.social" label="marcgraue.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jonmcbrine.bsky.social" label="jonmcbrine.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="worldoffizz.bsky.social" label="worldoffizz.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="ynnufentertainment.bsky.social" label="ynnufentertainment.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="ladyj2025.bsky.social" label="ladyj2025.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="baruksomar.bsky.social" label="baruksomar.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="drunkpotato.bsky.social" label="drunkpotato.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="firuzkutal" label="firuzkutal">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="Readbean@loops.video" label="Readbean@loops.video">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="jacarvajal-toons.bsky.social" label="jacarvajal-toons.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="dwwilliamson.bsky.social" label="dwwilliamson.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="JuaneleTamal@comicscamp.club" label="JuaneleTamal@comicscamp.club">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="potato.software" label="potato.software">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="SCHOLTENcartoon@feedbeat.me" label="SCHOLTENcartoon@feedbeat.me">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="itsjustdifferent.bsky.social" label="itsjustdifferent.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="alrozanskicartoons.bsky.social" label="alrozanskicartoons.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="Scofisticated@socel.net" label="Scofisticated@socel.net">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="Paudlitschek@dresden.network" label="Paudlitschek@dresden.network">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="cainmark@mstdn.social" label="cainmark@mstdn.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="funny.activitypub.awakari.com.ap.brid.gy" label="funny.activitypub.awakari.com.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="charmysarmy" label="charmysarmy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="suburbanfairytales.bsky.social" label="suburbanfairytales.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="danielpaul426.bsky.social" label="danielpaul426.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="swede1952.bsky.social" label="swede1952.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="hillizard.bsky.social" label="hillizard.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="tylercuddletail.bsky.social" label="tylercuddletail.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="scruffy2023.bsky.social" label="scruffy2023.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="johnny@lazygeek.cafe" label="johnny@lazygeek.cafe">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="tbilis13.bsky.social" label="tbilis13.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="bobopopomanga.bsky.social" label="bobopopomanga.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="lronlacy.bsky.social" label="lronlacy.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="CheapPontoon@beige.party" label="CheapPontoon@beige.party">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="edwinandpete.com" label="edwinandpete.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="bongolian.mstdn.social.ap.brid.gy" label="bongolian.mstdn.social.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="thecartoonistsfrnd.bsky.social" label="thecartoonistsfrnd.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jonathaneilbeck.bsky.social" label="jonathaneilbeck.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="Alleman@mastodon.world" label="Alleman@mastodon.world">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="scofisticated.socel.net.ap.brid.gy" label="scofisticated.socel.net.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="thinkgreen.bsky.social" label="thinkgreen.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="alexanderdraws.bsky.social" label="alexanderdraws.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="donnbraan.bsky.social" label="donnbraan.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="vladimir-balcar.zpravobot.news.ap.brid.gy" label="vladimir-balcar.zpravobot.news.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jckaelin.bsky.social" label="jckaelin.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="birdwriterwrites.bsky.social" label="birdwriterwrites.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="weeklyhumorist.bsky.social" label="weeklyhumorist.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="freaktoyz.com" label="freaktoyz.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="Nietlientje@c.im" label="Nietlientje@c.im">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pasquinel.bsky.social" label="pasquinel.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="StClinton@blacktwitter.io" label="StClinton@blacktwitter.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="FrankCookiefox" label="FrankCookiefox">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pepo@toot.io" label="pepo@toot.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="mark_and_draw@mastodon.art" label="mark_and_draw@mastodon.art">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="sfcd.eu" label="sfcd.eu">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="illwillpress" label="illwillpress">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="morwaldmarine.bsky.social" label="morwaldmarine.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="hunnyhivestudios.bsky.social" label="hunnyhivestudios.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="stclinton.com" label="stclinton.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="themadcartoonist.bsky.social" label="themadcartoonist.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="vaforestdweller.bsky.social" label="vaforestdweller.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="lilloserlatte.bsky.social" label="lilloserlatte.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="scrollbots_com" label="scrollbots_com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="The_Whore_of_Blahbylon" label="The_Whore_of_Blahbylon">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="laszloedgar.bsky.social" label="laszloedgar.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="thesophisticate.bsky.social" label="thesophisticate.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="blag@typo.social" label="blag@typo.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="cheekyian.bsky.social" label="cheekyian.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jon_mcbrine_author" label="jon_mcbrine_author">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="kneebys.bsky.social" label="kneebys.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="firuzkutal.bsky.social" label="firuzkutal.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="sodacomics.bsky.social" label="sodacomics.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jrdemery.bsky.social" label="jrdemery.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="AdoroIlGenio@mastodon.uno" label="AdoroIlGenio@mastodon.uno">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="wordsworklab.bsky.social" label="wordsworklab.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="AbsoluteMemery@tribe.net" label="AbsoluteMemery@tribe.net">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="thestorytime.bsky.social" label="thestorytime.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="dandbeargr.bsky.social" label="dandbeargr.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="nicdipas" label="nicdipas">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="inautilo" label="inautilo">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="fiend_unpleasant@spectra.video" label="fiend_unpleasant@spectra.video">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="appassionato" label="appassionato">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="LibrarianRA@worldkey.io" label="LibrarianRA@worldkey.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="marmar@sunny.garden" label="marmar@sunny.garden">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="eyzmaster.bsky.social" label="eyzmaster.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="debutniverse@app.wafrn.net" label="debutniverse@app.wafrn.net">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="timib.bsky.social" label="timib.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="lawofthe3rd.bsky.social" label="lawofthe3rd.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="colormegeeky.bsky.social" label="colormegeeky.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jenniferchelsea.bsky.social" label="jenniferchelsea.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="kittenfox55.bsky.social" label="kittenfox55.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jd@todon.eu" label="jd@todon.eu">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="johannmayr@muenchen.social" label="johannmayr@muenchen.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="brittlesticks.bsky.social" label="brittlesticks.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="notheresir.bsky.social" label="notheresir.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="veidara.bsky.social" label="veidara.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="paigezilla.bsky.social" label="paigezilla.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="TexasObserver@texasobserver.social" label="TexasObserver@texasobserver.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="tdn1" label="tdn1">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="nintendohall.bsky.social" label="nintendohall.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="itsyee.bsky.social" label="itsyee.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2515" label="user2515">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1496" label="user1496">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9170" label="user9170">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3581" label="user3581">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9640" label="user9640">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4835" label="user4835">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6289" label="user6289">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6245" label="user6245">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2402" label="user2402">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7577" label="user7577">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1704" label="user1704">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8425" label="user8425">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3473" label="user3473">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4573" label="user4573">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4353" label="user4353">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9317" label="user9317">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8361" label="user8361">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6944" label="user6944">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7132" label="user7132">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4642" label="user4642">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2446" label="user2446">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2171" label="user2171">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5298" label="user5298">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5579" label="user5579">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7099" label="user7099">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5397" label="user5397">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3695" label="user3695">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2853" label="user2853">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8501" label="user8501">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7098" label="user7098">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8331" label="user8331">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6444" label="user6444">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2666" label="user2666">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4885" label="user4885">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5677" label="user5677">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2572" label="user2572">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6845" label="user6845">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1665" label="user1665">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4307" label="user4307">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2738" label="user2738">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3616" label="user3616">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8198" label="user8198">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5915" label="user5915">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6769" label="user6769">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8614" label="user8614">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2768" label="user2768">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8235" label="user8235">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2942" label="user2942">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3805" label="user3805">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4018" label="user4018">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4548" label="user4548">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7181" label="user7181">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3977" label="user3977">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3152" label="user3152">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2165" label="user2165">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9785" label="user9785">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6899" label="user6899">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3101" label="user3101">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2890" label="user2890">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8696" label="user8696">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3668" label="user3668">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4914" label="user4914">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1050" label="user1050">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2606" label="user2606">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5795" label="user5795">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6400" label="user6400">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5824" label="user5824">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5907" label="user5907">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6280" label="user6280">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9260" label="user9260">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8896" label="user8896">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4302" label="user4302">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3751" label="user3751">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2895" label="user2895">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3228" label="user3228">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4464" label="user4464">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4942" label="user4942">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7704" label="user7704">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9748" label="user9748">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3572" label="user3572">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9977" label="user9977">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3480" label="user3480">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6951" label="user6951">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3178" label="user3178">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5252" label="user5252">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4638" label="user4638">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4486" label="user4486">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9883" label="user9883">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8277" label="user8277">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2933" label="user2933">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8440" label="user8440">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1283" label="user1283">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8651" label="user8651">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9064" label="user9064">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1155" label="user1155">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8319" label="user8319">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1748" label="user1748">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4469" label="user4469">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4591" label="user4591">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9759" label="user9759">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1190" label="user1190">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1823" label="user1823">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3740" label="user3740">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9816" label="user9816">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4867" label="user4867">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8649" label="user8649">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1013" label="user1013">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5063" label="user5063">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7944" label="user7944">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9952" label="user9952">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7084" label="user7084">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8411" label="user8411">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1132" label="user1132">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8884" label="user8884">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9161" label="user9161">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4075" label="user4075">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2375" label="user2375">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9408" label="user9408">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1303" label="user1303">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9779" label="user9779">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user4420" label="user4420">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7057" label="user7057">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5151" label="user5151">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1856" label="user1856">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9627" label="user9627">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user5977" label="user5977">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8802" label="user8802">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2409" label="user2409">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9897" label="user9897">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user4605" label="user4605">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5276" label="user5276">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3448" label="user3448">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6517" label="user6517">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7143" label="user7143">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3594" label="user3594">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8384" label="user8384">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5354" label="user5354">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7249" label="user7249">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5989" label="user5989">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6613" label="user6613">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9130" label="user9130">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6877" label="user6877">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9749" label="user9749">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7814" label="user7814">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7995" label="user7995">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user4567" label="user4567">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9327" label="user9327">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8488" label="user8488">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5729" label="user5729">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2420" label="user2420">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6878" label="user6878">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6233" label="user6233">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9607" label="user9607">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user4444" label="user4444">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6970" label="user6970">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6568" label="user6568">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7478" label="user7478">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7172" label="user7172">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7007" label="user7007">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3007" label="user3007">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2217" label="user2217">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user4546" label="user4546">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9989" label="user9989">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8877" label="user8877">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7067" label="user7067">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9612" label="user9612">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3220" label="user3220">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2181" label="user2181">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5081" label="user5081">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9125" label="user9125">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2271" label="user2271">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7353" label="user7353">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user1437" label="user1437">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9114" label="user9114">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8044" label="user8044">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9051" label="user9051">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user1516" label="user1516">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3309" label="user3309">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3386" label="user3386">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9157" label="user9157">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2783" label="user2783">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5082" label="user5082">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8982" label="user8982">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user1980" label="user1980">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user4226" label="user4226">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2965" label="user2965">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8221" label="user8221">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8141" label="user8141">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5179" label="user5179">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2923" label="user2923">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user1123" label="user1123">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9539" label="user9539">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user1249" label="user1249">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6767" label="user6767">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user1702" label="user1702">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user4396" label="user4396">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8505" label="user8505">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2017" label="user2017">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5857" label="user5857">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9988" label="user9988">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8000" label="user8000">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7661" label="user7661">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3485" label="user3485">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user4816" label="user4816">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8891" label="user8891">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9879" label="user9879">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6484" label="user6484">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9675" label="user9675">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9735" label="user9735">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6248" label="user6248">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user4360" label="user4360">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user1105" label="user1105">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5410" label="user5410">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8027" label="user8027">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8034" label="user8034">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2740" label="user2740">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5126" label="user5126">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3493" label="user3493">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="johnnytoons.bsky.social" target="user2572" id="0" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="Bongolian@mstdn.social" target="rootbeercutie.bsky.social" id="1" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="bentheboarder.bsky.social" target="firuzkutal" id="2" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="kiddraws12.bsky.social" target="illwillpress" id="3" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="mynameissneeze.bsky.social" target="user5915" id="4" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="mynameissneeze.bsky.social" target="Readbean@loops.video" id="5" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="bigbadbuzzard.bsky.social" target="user2768" id="6" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="bigbadbuzzard.bsky.social" target="illwillpress" id="7" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="michellesmeralda.bsky.social" target="firuzkutal" id="8" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="rat3ded.bsky.social" target="user3695" id="9" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="talkingoverformers.bsky.social" target="JuaneleTamal@comicscamp.club" id="10" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="frankcookiefox.bsky.social" target="user9883" id="11" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="kateduvall.bsky.social" target="user6280" id="12" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="kateduvall.bsky.social" target="user8440" id="13" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="kateduvall.bsky.social" target="user1283" id="14" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="jmcdonall.bsky.social" target="user3101" id="15" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="dwwilliamson" target="user4567" id="16" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="dwwilliamson" target="user9327" id="17" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="dwwilliamson" target="user8488" id="18" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="dwwilliamson" target="user5729" id="19" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="dwwilliamson" target="user2420" id="20" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="dwwilliamson" target="user3220" id="21" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="dwwilliamson" target="user2181" id="22" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="f3rri-ferris.bsky.social" target="user8696" id="23" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="shadow27.bsky.social" target="user3616" id="24" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="margareterosali.bsky.social" target="user9785" id="25" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="margareterosali.bsky.social" target="user6899" id="26" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="margareterosali.bsky.social" target="user5977" id="27" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user2515" id="28" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user1496" id="29" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user9170" id="30" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user3581" id="31" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user9640" id="32" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user2446" id="33" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user2171" id="34" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user5298" id="35" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user5579" id="36" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user7099" id="37" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user1665" id="38" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user4307" id="39" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user2738" id="40" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user4018" id="41" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user4548" id="42" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user7181" id="43" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user3977" id="44" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user3152" id="45" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user2165" id="46" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user3668" id="47" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user4914" id="48" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user1050" id="49" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user2606" id="50" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user5795" id="51" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user6400" id="52" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user9260" id="53" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user8896" id="54" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user4302" id="55" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user3751" id="56" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user2895" id="57" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user3228" id="58" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user9977" id="59" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user3480" id="60" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user6951" id="61" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user3178" id="62" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user5252" id="63" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user8651" id="64" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user9064" id="65" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user1155" id="66" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user8319" id="67" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user1748" id="68" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user4469" id="69" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user9779" id="70" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user4420" id="71" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user7057" id="72" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user5151" id="73" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user1856" id="74" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="keoenl.bsky.social" target="user9627" id="75" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="ghostfan094.bsky.social" target="user7132" id="76" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="ghostfan094.bsky.social" target="user4642" id="77" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="dcstumpy.com" target="user9816" id="78" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="sarcasticpolitics.bsky.social" target="user6845" id="79" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="sarcasticpolitics.bsky.social" target="user4464" id="80" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="sarcasticpolitics.bsky.social" target="user4942" id="81" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="sarcasticpolitics.bsky.social" target="user1132" id="82" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="sarcasticpolitics.bsky.social" target="user8884" id="83" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="senoritavixy.bsky.social" target="user1823" id="84" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="senoritavixy.bsky.social" target="user3740" id="85" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="peterjriley2024" target="user2017" id="86" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="nathanielbaconx.bsky.social" target="user4638" id="87" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="nathanielbaconx.bsky.social" target="user4486" id="88" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="guysingerii.bsky.social" target="user6944" id="89" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="wayneedsonbryan.bsky.social" target="user5397" id="90" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="wayneedsonbryan.bsky.social" target="user5824" id="91" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="shiezson.bsky.social" target="user2890" id="92" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="buidlstoerung.bsky.social" target="user2853" id="93" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="buidlstoerung.bsky.social" target="user8501" id="94" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="buidlstoerung.bsky.social" target="user7098" id="95" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="buidlstoerung.bsky.social" target="user8331" id="96" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="buidlstoerung.bsky.social" target="user6444" id="97" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="buidlstoerung.bsky.social" target="user2666" id="98" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="buidlstoerung.bsky.social" target="user4885" id="99" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="buidlstoerung.bsky.social" target="user5677" id="100" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="Swede1952@universeodon.com" target="user4605" id="101" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="Swede1952@universeodon.com" target="user5276" id="102" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="Swede1952@universeodon.com" target="user3448" id="103" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="Swede1952@universeodon.com" target="user6517" id="104" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="Swede1952@universeodon.com" target="user7143" id="105" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="Swede1952@universeodon.com" target="user3594" id="106" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="worldoffizz.bsky.social" target="user7704" id="107" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="ladyj2025.bsky.social" target="user9759" id="108" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="dwwilliamson.bsky.social" target="user1190" id="109" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="JuaneleTamal@comicscamp.club" target="user4546" id="110" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="swede1952.bsky.social" target="user4835" id="111" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="swede1952.bsky.social" target="user6289" id="112" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="swede1952.bsky.social" target="user6245" id="113" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="swede1952.bsky.social" target="user2402" id="114" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="swede1952.bsky.social" target="user7577" id="115" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="swede1952.bsky.social" target="user1704" id="116" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="edwinandpete.com" target="user4867" id="117" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="edwinandpete.com" target="user8649" id="118" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="edwinandpete.com" target="user1013" id="119" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="edwinandpete.com" target="user5063" id="120" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="edwinandpete.com" target="user7944" id="121" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="edwinandpete.com" target="user9952" id="122" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="alexanderdraws.bsky.social" target="user8277" id="123" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="alexanderdraws.bsky.social" target="user2933" id="124" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="birdwriterwrites.bsky.social" target="user8235" id="125" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="birdwriterwrites.bsky.social" target="user2942" id="126" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="birdwriterwrites.bsky.social" target="user3805" id="127" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="pasquinel.bsky.social" target="user8411" id="128" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="pasquinel.bsky.social" target="user9161" id="129" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="pasquinel.bsky.social" target="user4075" id="130" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="pasquinel.bsky.social" target="user2375" id="131" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="pasquinel.bsky.social" target="user9408" id="132" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="pasquinel.bsky.social" target="user1303" id="133" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="mark_and_draw@mastodon.art" target="user8891" id="134" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="sfcd.eu" target="user8425" id="135" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="sfcd.eu" target="user3473" id="136" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="sfcd.eu" target="user4573" id="137" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="sfcd.eu" target="user4353" id="138" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="sfcd.eu" target="user9317" id="139" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="sfcd.eu" target="user8361" id="140" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="morwaldmarine.bsky.social" target="user8198" id="141" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="lilloserlatte.bsky.social" target="user6769" id="142" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="lilloserlatte.bsky.social" target="user8614" id="143" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user6613" id="144" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user9130" id="145" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user6877" id="146" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user9749" id="147" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user7814" id="148" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user7995" id="149" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user9607" id="150" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user4444" id="151" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user6970" id="152" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user6568" id="153" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user7478" id="154" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user7172" id="155" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user9125" id="156" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user2271" id="157" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user7353" id="158" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user1437" id="159" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user9114" id="160" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user8044" id="161" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user9051" id="162" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user1516" id="163" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user3309" id="164" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user3386" id="165" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user9157" id="166" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user1980" id="167" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user4226" id="168" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user2965" id="169" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user8221" id="170" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user8141" id="171" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user5179" id="172" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user5857" id="173" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user9988" id="174" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user8000" id="175" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user7661" id="176" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user3485" id="177" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user4816" id="178" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user9675" id="179" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user9735" id="180" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user6248" id="181" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user4360" id="182" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user1105" id="183" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user5410" id="184" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user8027" id="185" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user8034" id="186" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user2740" id="187" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user5126" id="188" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="The_Whore_of_Blahbylon" target="user3493" id="189" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="AbsoluteMemery@tribe.net" target="user6484" id="190" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="LibrarianRA@worldkey.io" target="user7249" id="191" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="LibrarianRA@worldkey.io" target="user5989" id="192" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="LibrarianRA@worldkey.io" target="user9989" id="193" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="LibrarianRA@worldkey.io" target="user8877" id="194" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="marmar@sunny.garden" target="user2923" id="195" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="marmar@sunny.garden" target="user1123" id="196" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="marmar@sunny.garden" target="user9539" id="197" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="marmar@sunny.garden" target="user1249" id="198" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="marmar@sunny.garden" target="user6767" id="199" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="marmar@sunny.garden" target="user1702" id="200" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="eyzmaster.bsky.social" target="user7084" id="201" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="jenniferchelsea.bsky.social" target="user5907" id="202" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user8384" id="203" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user5354" id="204" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user5824" id="205" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user6878" id="206" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user6233" id="207" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user7007" id="208" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user3007" id="209" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user2217" id="210" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user7067" id="211" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user9612" id="212" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user5081" id="213" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user2783" id="214" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user5082" id="215" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user8982" id="216" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user4396" id="217" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user8505" id="218" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="johannmayr@muenchen.social" target="user9879" id="219" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="notheresir.bsky.social" target="user9748" id="220" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="notheresir.bsky.social" target="user3572" id="221" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="veidara.bsky.social" target="user4591" id="222" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="TexasObserver@texasobserver.social" target="user8802" id="223" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="TexasObserver@texasobserver.social" target="user2409" id="224" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="TexasObserver@texasobserver.social" target="user9897" id="225" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="cartoons" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

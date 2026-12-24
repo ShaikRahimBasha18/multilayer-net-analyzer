@@ -1,0 +1,423 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-02-14">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="2" title="flow" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="type" type="string" />
+      <attribute id="1" title="platform" type="string" />
+    </attributes>
+    <nodes>
+      <node id="eurynomeandroid@killbait.com" label="eurynomeandroid@killbait.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="NiyazTechnologies" label="NiyazTechnologies">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="bestpizzaintown.bsky.social" label="bestpizzaintown.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="android.activitypub.awakari.com.ap.brid.gy" label="android.activitypub.awakari.com.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="newsinc24.bsky.social" label="newsinc24.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="tirupatitirumalainfo" label="tirupatitirumalainfo">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="thesankshep.bsky.social" label="thesankshep.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="desupporttourism.bsky.social" label="desupporttourism.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="anupyadav.bsky.social" label="anupyadav.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="synthshaman.bsky.social" label="synthshaman.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="theheadliner.bsky.social" label="theheadliner.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="artycraftz.bsky.social" label="artycraftz.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="scroll.in" label="scroll.in">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="heavydutyracks.bsky.social" label="heavydutyracks.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="vaarthaakshaya" label="vaarthaakshaya">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="BIGTVMojify" label="BIGTVMojify">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="lavanyadeepak" label="lavanyadeepak">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="vedicvibe.bsky.social" label="vedicvibe.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="hindustan-times.bsky.social" label="hindustan-times.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="telegram.activitypub.awakari.com.ap.brid.gy" label="telegram.activitypub.awakari.com.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="todayheadline.bsky.social" label="todayheadline.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="socialnews.xyz" label="socialnews.xyz">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="stpplantmanufact.bsky.social" label="stpplantmanufact.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="bigorre_org" label="bigorre_org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="TycoonWorld" label="TycoonWorld">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="statemirrornews.bsky.social" label="statemirrornews.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="trendlyric.bsky.social" label="trendlyric.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="teluguvibrations.bsky.social" label="teluguvibrations.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="crickettimes.com" label="crickettimes.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="Mathrubhumi_English" label="Mathrubhumi_English">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="wtpplant.bsky.social" label="wtpplant.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="indiaweekly.bsky.social" label="indiaweekly.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="telugupost.bsky.social" label="telugupost.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="diarytimes.bsky.social" label="diarytimes.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="ttinfo.bsky.social" label="ttinfo.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="latestnewsx9.bsky.social" label="latestnewsx9.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="supermarketracks.bsky.social" label="supermarketracks.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="trainaccident@news.hostdon.ne.jp" label="trainaccident@news.hostdon.ne.jp">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="handle.invalid" label="handle.invalid">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="vaartharavi" label="vaartharavi">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="logo-ped.bsky.social" label="logo-ped.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="indiawest.bsky.social" label="indiawest.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="theraisinahills.bsky.social" label="theraisinahills.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="gibnnetwork.bsky.social" label="gibnnetwork.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="bigorre-org.mastodon.social.ap.brid.gy" label="bigorre-org.mastodon.social.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="hsdstoragetank.bsky.social" label="hsdstoragetank.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="slowestnews.bsky.social" label="slowestnews.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="sservshare.bsky.social" label="sservshare.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="news.sunrisestate.in.ap.brid.gy" label="news.sunrisestate.in.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="4quazulu.bsky.social" label="4quazulu.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="pavan121.bsky.social" label="pavan121.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="openrange.bsky.social" label="openrange.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="banumoorthy.bsky.social" label="banumoorthy.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="storagetanks.bsky.social" label="storagetanks.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="globalcrowds.bsky.social" label="globalcrowds.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="bbcasiannetworkbot.bsky.social" label="bbcasiannetworkbot.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="buzztoday.bsky.social" label="buzztoday.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="digiyadu.bsky.social" label="digiyadu.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="getbuzz.bsky.social" label="getbuzz.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="bestpizzaintown.bsky.social" target="Mathrubhumi_English" id="0" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="2" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="android.activitypub.awakari.com.ap.brid.gy" target="vaarthaakshaya" id="1" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="2" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="newsinc24.bsky.social" target="bigorre_org" id="2" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="2" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="thesankshep.bsky.social" target="vaarthaakshaya" id="3" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="2" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="desupporttourism.bsky.social" target="Mathrubhumi_English" id="4" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="2" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="anupyadav.bsky.social" target="vaarthaakshaya" id="5" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="2" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="synthshaman.bsky.social" target="vaarthaakshaya" id="6" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="2" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="theheadliner.bsky.social" target="bigorre_org" id="7" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="2" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="artycraftz.bsky.social" target="Mathrubhumi_English" id="8" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="2" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="scroll.in" target="lavanyadeepak" id="9" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="2" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

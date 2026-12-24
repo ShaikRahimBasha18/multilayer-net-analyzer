@@ -1,0 +1,1925 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-02-14">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="3" title="topic" type="string" />
+      <attribute id="4" title="platform" type="string" />
+      <attribute id="5" title="flow" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="type" type="string" />
+      <attribute id="1" title="platform" type="string" />
+      <attribute id="2" title="engagement_source" type="string" />
+    </attributes>
+    <nodes>
+      <node id="jmhill@infosec.exchange" label="jmhill@infosec.exchange">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pyohio.org" label="pyohio.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="byczech.bezdezinfa.cz@bsky.brid.gy" label="byczech.bezdezinfa.cz@bsky.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="postgresql.activitypub.awakari.com.ap.brid.gy" label="postgresql.activitypub.awakari.com.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="smagnusson@graphics.social" label="smagnusson@graphics.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="novatopflex.wordpress.com@novatopflex.wordpress.com" label="novatopflex.wordpress.com@novatopflex.wordpress.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="mitchxlt@mstdn.games" label="mitchxlt@mstdn.games">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="jspath55@chaos.social" label="jspath55@chaos.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="g-am-era.bsky.social" label="g-am-era.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="rhettallain.bsky.social" label="rhettallain.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="pyconde@fosstodon.org" label="pyconde@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="harsh70117.bsky.social" label="harsh70117.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="paintgoblin.bsky.social" label="paintgoblin.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jobsfordevelopers@mastodon.world" label="jobsfordevelopers@mastodon.world">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="Riduidel@framapiaf.org" label="Riduidel@framapiaf.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="physaliacourses.bsky.social" label="physaliacourses.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="offby1.wandering.shop.ap.brid.gy" label="offby1.wandering.shop.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="pynori.bsky.social" label="pynori.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="davep.fosstodon.org.ap.brid.gy" label="davep.fosstodon.org.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="FraunhoferFOKUS@social.bund.de" label="FraunhoferFOKUS@social.bund.de">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="fabien_torre@piaille.fr" label="fabien_torre@piaille.fr">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="adamghill@indieweb.social" label="adamghill@indieweb.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="thomas_sandmann@genomic.social" label="thomas_sandmann@genomic.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="robertspang@chaos.social" label="robertspang@chaos.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="vaynrat.bsky.social" label="vaynrat.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="benoitc.bsky.social" label="benoitc.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="flowsterapp.bsky.social" label="flowsterapp.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="OpenAIRE" label="OpenAIRE">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="aziz@functional.cafe" label="aziz@functional.cafe">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="offby1@wandering.shop" label="offby1@wandering.shop">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="dc0d.bsky.social" label="dc0d.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="topickapp.bsky.social" label="topickapp.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="potato.software" label="potato.software">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="acubura.bsky.social" label="acubura.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="slint@fosstodon.org" label="slint@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="poxviridae@piaille.fr" label="poxviridae@piaille.fr">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="hugovk" label="hugovk">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pyberlin" label="pyberlin">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="sayzard@mastodon.sayzard.org" label="sayzard@mastodon.sayzard.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="RodStephens@hachyderm.io" label="RodStephens@hachyderm.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="frague59@pouet.chapril.org" label="frague59@pouet.chapril.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="habr@zhub.link" label="habr@zhub.link">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="maik.norden.social.ap.brid.gy" label="maik.norden.social.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="unicorn@fosstodon.org" label="unicorn@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="python-job-alert.activitypub.awakari.com.ap.brid.gy" label="python-job-alert.activitypub.awakari.com.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="moreplease-au.bsky.social" label="moreplease-au.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="semantic-search.activitypub.awakari.com.ap.brid.gy" label="semantic-search.activitypub.awakari.com.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="d1cor@mstdn.io" label="d1cor@mstdn.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="qiita@rss-mstdn.studiofreesia.com" label="qiita@rss-mstdn.studiofreesia.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="d_prieto@peoplemaking.games" label="d_prieto@peoplemaking.games">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="ellie@ellieayla.net" label="ellie@ellieayla.net">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="villares@ciberlandia.pt" label="villares@ciberlandia.pt">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="MadMike77@chaos.social" label="MadMike77@chaos.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="01micko@aus.social" label="01micko@aus.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="nicokosi.bsky.social" label="nicokosi.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="justjodiemay.bsky.social" label="justjodiemay.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="dariia.bsky.social" label="dariia.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="pycon@fosstodon.org" label="pycon@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="lexplt@hachyderm.io" label="lexplt@hachyderm.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="irods@fosstodon.org" label="irods@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="brianallbee.bsky.social" label="brianallbee.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="247codegirl.bsky.social" label="247codegirl.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="djangocon.us" label="djangocon.us">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jhale.dev" label="jhale.dev">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="illestpreacha.bsky.social" label="illestpreacha.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="hackeryarn" label="hackeryarn">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="247CodeGirl" label="247CodeGirl">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="aiwithharsh@techhub.social" label="aiwithharsh@techhub.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="shaharyarranjah1.bsky.social" label="shaharyarranjah1.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="searchengine.activitypub.awakari.com.ap.brid.gy" label="searchengine.activitypub.awakari.com.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="wsa@rebel.ar" label="wsa@rebel.ar">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="splitcells@fosstodon.org" label="splitcells@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="brass75@twit.social" label="brass75@twit.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="nerdworldorder.bsky.social" label="nerdworldorder.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="teachmepython.bsky.social" label="teachmepython.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="bearcloudhoney.bsky.social" label="bearcloudhoney.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="f800gecko.mastodon.online.ap.brid.gy" label="f800gecko.mastodon.online.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="slint.dev" label="slint.dev">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="apardo.spluca.org" label="apardo.spluca.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="leanpub" label="leanpub">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pycascades@hachyderm.io" label="pycascades@hachyderm.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="15r10nk@fosstodon.org" label="15r10nk@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="paintgoblin@dice.camp" label="paintgoblin@dice.camp">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="alexkehayias" label="alexkehayias">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="ramalho.org" label="ramalho.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="cleder@hachyderm.io" label="cleder@hachyderm.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pytexas.org" label="pytexas.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="pyconpt.bsky.social" label="pyconpt.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="maxim-sakhno.bsky.social" label="maxim-sakhno.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="peterdalmaris.bsky.social" label="peterdalmaris.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="linuxgal.techhub.social.ap.brid.gy" label="linuxgal.techhub.social.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="veit" label="veit">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="Posit@fosstodon.org" label="Posit@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="TechKeysX" label="TechKeysX">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="rvstaveren@mastodon.online" label="rvstaveren@mastodon.online">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="hackeryarn.mastodon.social.ap.brid.gy" label="hackeryarn.mastodon.social.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="conansysadmin@mstdn.social" label="conansysadmin@mstdn.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="llms.activitypub.awakari.com.ap.brid.gy" label="llms.activitypub.awakari.com.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="fedi.northbaypython.org" label="fedi.northbaypython.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="ekascloud.bsky.social" label="ekascloud.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="elearninterviewgig.bsky.social" label="elearninterviewgig.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="rye@ioc.exchange" label="rye@ioc.exchange">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="davidr@hachyderm.io" label="davidr@hachyderm.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="ubuntu_touch@mstdn.social" label="ubuntu_touch@mstdn.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="dplattsf.sfba.social.ap.brid.gy" label="dplattsf.sfba.social.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="caten@mathstodon.xyz" label="caten@mathstodon.xyz">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="aiandemily" label="aiandemily">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="lobsters" label="lobsters">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="thesocialsage.bsky.social" label="thesocialsage.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="functionalprogramming.activitypub.awakari.com.ap.brid.gy" label="functionalprogramming.activitypub.awakari.com.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="stephenblum" label="stephenblum">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="thomas-sandmann.genomic.social.ap.brid.gy" label="thomas-sandmann.genomic.social.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="driscollis" label="driscollis">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="trey.io" label="trey.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="davep.org" label="davep.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="f800gecko@mastodon.online" label="f800gecko@mastodon.online">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="Changaco@diaspodon.fr" label="Changaco@diaspodon.fr">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="chuso@floss.social" label="chuso@floss.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="passagemath.org" label="passagemath.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="codedrome" label="codedrome">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="geraldew@fosstodon.org" label="geraldew@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="buildwithai85.bsky.social" label="buildwithai85.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="packyanderson.bsky.social@bsky.brid.gy" label="packyanderson.bsky.social@bsky.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="adtzlr@mathstodon.xyz" label="adtzlr@mathstodon.xyz">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="x0g3ndrysogx.bsky.social" label="x0g3ndrysogx.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="irods.org" label="irods.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="mrwizard82d1.bsky.social" label="mrwizard82d1.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="konomikitten@tech.lgbt" label="konomikitten@tech.lgbt">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pythonrennes@social.breizhcamp.org" label="pythonrennes@social.breizhcamp.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="fraunhoferfokus.bsky.social" label="fraunhoferfokus.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="mliezun.bsky.social" label="mliezun.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="LisaHornung@fosstodon.org" label="LisaHornung@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="djangonews" label="djangonews">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="dhobern@scicomm.xyz" label="dhobern@scicomm.xyz">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="firesphere.cloudisland.nz.ap.brid.gy" label="firesphere.cloudisland.nz.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="dreammap.org" label="dreammap.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="programmerhumor-io.bsky.social" label="programmerhumor-io.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="lernerpython.com" label="lernerpython.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="veit-schiele.de" label="veit-schiele.de">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="PythonPeak" label="PythonPeak">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="ned.sh" label="ned.sh">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="pycascades.bsky.social" label="pycascades.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="sofianepython.bsky.social" label="sofianepython.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="giswqs.bsky.social" label="giswqs.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="elrothtomias.bsky.social" label="elrothtomias.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="bilaltariq01.bsky.social" label="bilaltariq01.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="sstendahl@floss.social" label="sstendahl@floss.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="shaharyarranjah1" label="shaharyarranjah1">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="benjaminlistwon.com" label="benjaminlistwon.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="python.berlin" label="python.berlin">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="wwphilosophy.bsky.social" label="wwphilosophy.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="StatisticsGlobe" label="StatisticsGlobe">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="embernoglow.bsky.social" label="embernoglow.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="nicokosi@fosstodon.org" label="nicokosi@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="joachimschork.bsky.social" label="joachimschork.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="dplattsf@sfba.social" label="dplattsf@sfba.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="treyhunner" label="treyhunner">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="jobboardsearch.com" label="jobboardsearch.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="CuratedHackerNews" label="CuratedHackerNews">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="packyanderson.bsky.social" label="packyanderson.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="chuso" label="chuso">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="ployririn.bsky.social" label="ployririn.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jakeroid.bsky.social" label="jakeroid.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="d-prieto.peoplemaking.games.ap.brid.gy" label="d-prieto.peoplemaking.games.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="BrianAllbee" label="BrianAllbee">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="ehmatthes@fosstodon.org" label="ehmatthes@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="gtronix@infosec.exchange" label="gtronix@infosec.exchange">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pythonbytes@fosstodon.org" label="pythonbytes@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="TurboLearnPHP" label="TurboLearnPHP">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="jugendgruppe_ccc_goe@norden.social" label="jugendgruppe_ccc_goe@norden.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="NorthBayPython@social.northbaypython.org" label="NorthBayPython@social.northbaypython.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="rodstephensbooks.bsky.social" label="rodstephensbooks.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="byczech.bezdezinfa.cz" label="byczech.bezdezinfa.cz">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="JGraber" label="JGraber">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="prathameshnium.bsky.social" label="prathameshnium.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="webknjaz.me" label="webknjaz.me">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="kris@uitsmijter.io" label="kris@uitsmijter.io">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pythonbytes.fm" label="pythonbytes.fm">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="maxoncodes.bsky.social" label="maxoncodes.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="petervanderdoes@mas.to" label="petervanderdoes@mas.to">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="kantel" label="kantel">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="juulcat@mastodon.gamedev.place" label="juulcat@mastodon.gamedev.place">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pyconde.bsky.social" label="pyconde.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="veganjackson.bsky.social" label="veganjackson.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="linuxgal@techhub.social" label="linuxgal@techhub.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="cosmicventur.bsky.social" label="cosmicventur.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="jgraber.bsky.social" label="jgraber.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="allaboutsecurity" label="allaboutsecurity">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="hasanaligultekin@me.dm" label="hasanaligultekin@me.dm">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="juanbits@mastodon.mx" label="juanbits@mastodon.mx">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="hncompanion.com" label="hncompanion.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="aihackerjobs.bsky.social" label="aihackerjobs.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="bobthetraveler@mastodon.world" label="bobthetraveler@mastodon.world">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="villares@pynews.com.br" label="villares@pynews.com.br">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="techkeysx.bsky.social" label="techkeysx.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="Firesphere@cloudisland.nz" label="Firesphere@cloudisland.nz">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="bterwijn@fosstodon.org" label="bterwijn@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="gyptazy@gyptazy.com" label="gyptazy@gyptazy.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="DerRente@mastodontech.de" label="DerRente@mastodontech.de">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pycon.us" label="pycon.us">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="dobby1738.bsky.social" label="dobby1738.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="passagemath.org@bsky.brid.gy" label="passagemath.org@bsky.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="mark@mastodon.fixermark.com" label="mark@mastodon.fixermark.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="falik56.bsky.social" label="falik56.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="Reuven@fosstodon.org" label="Reuven@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="djangocon@fosstodon.org" label="djangocon@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="testdouble.bsky.social" label="testdouble.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="antonvorobets.com" label="antonvorobets.com">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="daletudgehumor.bsky.social" label="daletudgehumor.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="wheregroup" label="wheregroup">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="leanpub.bsky.social" label="leanpub.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="codedrome.bsky.social" label="codedrome.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="mstefx.bsky.social" label="mstefx.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="doktorv.bsky.social" label="doktorv.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="poleguy" label="poleguy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="webknjaz.me@bsky.brid.gy" label="webknjaz.me@bsky.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="jankatins@fosstodon.org" label="jankatins@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="shaharyarranjah1.mastodon.social.ap.brid.gy" label="shaharyarranjah1.mastodon.social.ap.brid.gy">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="IllestPreacha@post.lurk.org" label="IllestPreacha@post.lurk.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="pytexas@fosstodon.org" label="pytexas@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="diazona@techhub.social" label="diazona@techhub.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="NerdWorldOrder@sigmoid.social" label="NerdWorldOrder@sigmoid.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="davep@fosstodon.org" label="davep@fosstodon.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="protobio.bsky.social" label="protobio.bsky.social">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="TeddyTheBest@framapiaf.org" label="TeddyTheBest@framapiaf.org">
+        <attvalues>
+          <attvalue for="0" value="author" />
+          <attvalue for="1" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8546" label="user8546">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7349" label="user7349">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9305" label="user9305">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user9912" label="user9912">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user6018" label="user6018">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1864" label="user1864">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2326" label="user2326">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user7220" label="user7220">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8519" label="user8519">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user2549" label="user2549">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user3603" label="user3603">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user1189" label="user1189">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8793" label="user8793">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8636" label="user8636">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="bluesky" />
+        </attvalues>
+      </node>
+      <node id="user8814" label="user8814">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9649" label="user9649">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3843" label="user3843">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2435" label="user2435">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user1873" label="user1873">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5593" label="user5593">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7302" label="user7302">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7484" label="user7484">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3765" label="user3765">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user4469" label="user4469">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2802" label="user2802">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9883" label="user9883">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3050" label="user3050">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2846" label="user2846">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9826" label="user9826">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user1092" label="user1092">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2311" label="user2311">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9155" label="user9155">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5084" label="user5084">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user1374" label="user1374">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2866" label="user2866">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user8998" label="user8998">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5605" label="user5605">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user9774" label="user9774">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user2467" label="user2467">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user5364" label="user5364">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3724" label="user3724">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user6827" label="user6827">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user7374" label="user7374">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+      <node id="user3879" label="user3879">
+        <attvalues>
+          <attvalue for="0" value="user" />
+          <attvalue for="2" value="mastodon" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="jmhill@infosec.exchange" target="user3765" id="0" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="jmhill@infosec.exchange" target="user4469" id="1" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="postgresql.activitypub.awakari.com.ap.brid.gy" target="smagnusson@graphics.social" id="2" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="jspath55@chaos.social" target="paintgoblin.bsky.social" id="3" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="jspath55@chaos.social" target="offby1.wandering.shop.ap.brid.gy" id="4" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="jspath55@chaos.social" target="davep.fosstodon.org.ap.brid.gy" id="5" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="rhettallain.bsky.social" target="Riduidel@framapiaf.org" id="6" weight="0.5" type="cross_platform">
+        <attvalues>
+          <attvalue for="5" value="bluesky→mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="offby1.wandering.shop.ap.brid.gy" target="user8519" id="7" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="pynori.bsky.social" target="user1189" id="8" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="adamghill@indieweb.social" target="user2846" id="9" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="adamghill@indieweb.social" target="user8998" id="10" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="vaynrat.bsky.social" target="user2549" id="11" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="vaynrat.bsky.social" target="user3603" id="12" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="OpenAIRE" target="user5084" id="13" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="offby1@wandering.shop" target="user5605" id="14" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="offby1@wandering.shop" target="user9774" id="15" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="offby1@wandering.shop" target="user2467" id="16" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="offby1@wandering.shop" target="user5364" id="17" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="offby1@wandering.shop" target="user3724" id="18" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="offby1@wandering.shop" target="user6827" id="19" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="unicorn@fosstodon.org" target="user7374" id="20" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="d_prieto@peoplemaking.games" target="user9155" id="21" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="MadMike77@chaos.social" target="user1374" id="22" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="dariia.bsky.social" target="user9305" id="23" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="pycon@fosstodon.org" target="user9883" id="24" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="lexplt@hachyderm.io" target="user3050" id="25" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="brass75@twit.social" target="user2802" id="26" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="caten@mathstodon.xyz" target="user9826" id="27" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="caten@mathstodon.xyz" target="user1092" id="28" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="f800gecko@mastodon.online" target="user1873" id="29" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="konomikitten@tech.lgbt" target="user7484" id="30" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="lernerpython.com" target="user8636" id="31" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="embernoglow.bsky.social" target="user7349" id="32" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="nicokosi@fosstodon.org" target="user2866" id="33" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="treyhunner" target="user3879" id="34" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="ployririn.bsky.social" target="user1864" id="35" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="ployririn.bsky.social" target="user2326" id="36" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="byczech.bezdezinfa.cz" target="user8546" id="37" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="pythonbytes.fm" target="user8793" id="38" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="petervanderdoes@mas.to" target="user2311" id="39" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="linuxgal@techhub.social" target="user5593" id="40" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="allaboutsecurity" target="user7302" id="41" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="gyptazy@gyptazy.com" target="user8814" id="42" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="gyptazy@gyptazy.com" target="user9649" id="43" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="pycon.us" target="user6018" id="44" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="mark@mastodon.fixermark.com" target="user2435" id="45" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+      <edge source="daletudgehumor.bsky.social" target="user9912" id="46" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="doktorv.bsky.social" target="user7220" id="47" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="bluesky" />
+        </attvalues>
+      </edge>
+      <edge source="TeddyTheBest@framapiaf.org" target="user3843" id="48" weight="1.0" type="engagement">
+        <attvalues>
+          <attvalue for="3" value="Python" />
+          <attvalue for="4" value="mastodon" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
